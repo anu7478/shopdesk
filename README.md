@@ -2,7 +2,7 @@
 
 A lightweight point-of-sale and inventory system for small retail shops: grocery, vegetable/fruit stores, kirana and dairy outlets. Built with plain **PHP 8 + PDO** so it runs on any shared hosting, no framework needed.
 
-![Dashboard](screenshots/02-dashboard.png)
+<p align="center"><img src="assets/cover.svg" alt="ShopDesk" width="100%"></p>
 
 ## Features
 
@@ -13,10 +13,6 @@ A lightweight point-of-sale and inventory system for small retail shops: grocery
 - **Inventory management**: add/edit products, SKU, unit (kg, pc, dozen, bunch), cost and selling price
 - **Printable invoices** with a clean receipt layout
 - **Secure by default**: prepared statements everywhere, CSRF tokens on every form, `password_hash` logins, output escaping
-
-| New bill | Invoice | Inventory |
-|---|---|---|
-| ![POS](screenshots/03-new-bill.png) | ![Invoice](screenshots/04-invoice.png) | ![Inventory](screenshots/05-inventory.png) |
 
 ## Tech stack
 
